@@ -5,7 +5,7 @@
 <meta name="description" content="Windows 个人笔记工作台。批量整理链接，导入本机知识包，离线检索并从摘录回到原文。打开即可试用页面上的示例。">
 <meta name="theme-color" content="#101310"><meta name="referrer" content="no-referrer">
 <meta property="og:title" content="拾记 NotesStudio · 收藏过的内容，用时找得到。"><meta property="og:description" content="收录、检索、回看，让自己的笔记派上用场。Windows 个人版。"><meta property="og:image" content="https://fizz0x11.github.io/fizz-notes-studio-site/cover.jpg">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="main.js"></script></head>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=kb2"><script defer src="main.js?v=kb2"></script></head>
 <body>
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol><symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol><symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol></svg>
 <header><div class="wrap top"><a href="#home" class="brand"><img src="mark.svg" width="35" height="35" alt="">拾记 <span>NotesStudio</span></a><nav><a href="#demo">试一试</a><a href="#tour">界面实拍</a><a href="#install">AI 安装</a><a href="#faq">常见问题</a></nav><a class="outline btn" href="#get">获取拾记 <svg><use href="#out"/></svg></a></div></header>
@@ -13,9 +13,13 @@
 <section class="hero"><div class="wrap split">
 <div class="intro"><div class="tag"><i></i> Windows 个人版 <span>/</span> v1.1.1</div>
 <h1>收藏过的内容，<br><em>用时找得到。</em></h1>
-<p>把散落的文章、视频链接和读书笔记整理到一起。想用时，直接提问，从答案点回当时读过的那一段。</p>
-<div class="actions"><a class="btn primary" href="#demo">试试离线问答 <svg><use href="#arrow"/></svg></a><a class="btn neutral" href="#tour">看看工作台</a></div>
-<div class="micro">单文件启动 <b>·</b> 无需登录即可阅读 <b>·</b> 支持导入知识包</div>
+<p>用拾记整理 Get 笔记，把知识包交给你常用的 AI。让它从你的收藏里找资料、列计划，每条建议都能回查笔记。</p>
+<div class="handoff">
+<div role="group" aria-label="选择提示词"><button data-mode="use" aria-pressed="true">已有知识包</button><button data-mode="setup" aria-pressed="false">首次安装</button></div>
+<div id="oneLine"></div>
+<div class="actions"><button id="oneCopy" class="btn primary">复制给我的 AI</button><a id="how" href="#use">看调用示例 →</a></div>
+<small id="handoffStatus" role="status"></small></div>
+<div class="micro"><a href="#demo">试试离线问答 ↗</a>　·　<a href="#tour">看看工作台 ↗</a></div>
 </div>
 <div class="art"><div class="grid"></div>
 <button class="frame" data-img="overview.jpg" aria-label="放大工作台总览演示图"><img src="overview.jpg" alt="拾记个人版总览，含演示笔记统计、预算和收录趋势" width="1830" height="1206"></button>
@@ -23,6 +27,17 @@
 <strong>谁负责、交付什么、何时完成。</strong><small><svg><use href="#book"/></svg> 摘录自《让会议纪要变成行动清单》<svg><use href="#out"/></svg></small></a>
 <div class="caption">工作台实拍 · 演示数据</div>
 </div></div></section>
+<section class="wrap block" id="use"><div class="label">用你自己的 AI　/　本机只读</div><h2>把收藏变成一份行动计划。</h2>
+<p>首次使用时，把上面的一句话和本机文件路径发给能读取本机文件的 AI。已有知识包可直接用。已有工作台则先在对应空间点「导出备份」。新增笔记后请重新导出。</p>
+<div class="aiCard"><div><strong>我刚开始学 AI，每天只有 20 分钟，先试什么？</strong>
+<p>第 1 天　选一款工具，跟一个短教程完成一次操作。</p>
+<p>第 2 天　把一段读书摘录整理成笔记，保留页码和自己的问题。</p>
+<p>第 3 天　让 AI 从笔记里找出昨天的问题，核对引用，再决定哪一步值得自动化。</p>
+<small>根据入门、读书笔记和工作流三类资料整理的示例。计划由外部 AI 编排，拾记负责提供资料。</small></div></div>
+<details class="instructions"><summary>真实知识库实测 · 10 个主题，90 条摘录回查</summary>
+<p>Windows 个人版 v1.1.1 导入 18,882 条，再导出 JSON。外部只读脚本分别检索原知识包、备份和 17,981 条的另一份 ZIP，每个主题每份取 3 条。全部摘录可按记录序号回查，前两份的 30 条摘录按顺序一致。私人数据不随软件分发。</p>
+<p>关键词命中不等于答案正确。例如搜“提示词 工程”也会遇到人生类比。请 AI 检查上下文，排除无关材料。云端 AI 可能收到摘录，私密资料请使用本地模型。</p></details>
+<div class="actions"><a class="btn neutral" href="use.txt">给 AI 的完整说明</a><a href="search-notes.py" download>下载只读检索脚本 ↓</a><a href="validation.txt">查看实测方法 ↗</a></div></section>
 <section id="demo" class="light"><div class="wrap split lab">
 <div><div class="label">01 / 离线问答</div><h2>你问一句，<br>笔记给出原文。</h2><p>选择话题，查看桌面版对这条问题给出的首条摘录。展开出处，核对原文。</p><small>预设问题展示 v1.1.1 实测摘录。自由输入仅在网页样例中查找关键词，不会上传。</small></div>
 <div class="demoBox"><form id="form"><svg><use href="#lens"/></svg><input id="query" aria-label="检索示例笔记" maxlength="100" autocomplete="off" value="会议结束，怎么跟进行动项？"><button aria-label="搜索"><svg><use href="#arrow"/></svg></button></form>

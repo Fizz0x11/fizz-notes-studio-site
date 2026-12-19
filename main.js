@@ -45,3 +45,18 @@ async function copyToAI(button,content){
 }
 $('#copyAI').onclick=()=>copyToAI($('#copyAI'),'请读取以下安装说明，帮我在这台 Windows 电脑安装并验收拾记。先核对安装包校验值，不要登录 Get 或提交任务。 '+$('#installLink').href);
 $('#copyAll').onclick=()=>copyToAI($('#copyAll'),textForAI);
+
+const modes={use:["请按 https://fizz0x11.github.io/fizz-notes-studio-site/use.txt 只读检索我指定的拾记知识包，找出 3 篇适合 AI 新手的笔记，给我一份三天练习计划，附标题、记录序号和对应摘录。",'只需知识包或备份和能读本机文件的 AI。','#use','看调用示例 →'],setup:["请按 https://fizz0x11.github.io/fizz-notes-studio-site/install.txt 在这台 Windows 电脑安装并验收拾记，先核对安装包，不登录 Get、不提交任务。",'私有测试需仓库权限或邀请人提供的 EXE。','#install','看安装说明 →']};
+function switchPrompt(mode){
+ const [line,tip,url,label]=modes[mode];
+ $('#oneLine').textContent=line;$('#handoffStatus').textContent=tip;
+ $('#how').href=url;$('#how').textContent=label;
+ document.querySelectorAll('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.mode===mode)));
+}
+document.querySelectorAll('[data-mode]').forEach(el=>el.onclick=()=>switchPrompt(el.dataset.mode));
+switchPrompt('use');
+$('#oneCopy').onclick=async()=>{
+ const line=$('#oneLine');
+ try{await navigator.clipboard.writeText(line.textContent);$('#handoffStatus').textContent='已复制，请粘贴到你自己的 AI。'}
+ catch{const range=document.createRange();range.selectNodeContents(line);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);$('#handoffStatus').textContent='提示词已选中，请手动复制。'}
+};
