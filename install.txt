@@ -1,0 +1,19 @@
+请在我这台 Windows x64 电脑上安装并验证「拾记 NotesStudio v1.1.1（Build 6）」。你需要能访问本机文件并运行程序。若只有网页聊天能力，请说明无法代装，不要声称已经完成。
+
+一、先检查环境
+检查系统架构、Microsoft Edge 和已有拾记版本。若同版本或更高版本已经可以使用，不要降级或重复安装。不要关闭正在运行的工作台，不删除浏览器数据、旧版程序、笔记或登录信息。若旧版服务正在运行，提醒我先保存工作并在工作台点「关闭服务」，再继续切换。
+
+二、只从可信位置取得文件
+优先使用我明确提供的 NotesStudio.exe 或我的下载目录中同名文件。若没有，且已登录的 GitHub 账号有仓库读取权限，将以下命令放在新建的空暂存目录中执行：
+gh release download v1.1.1 --repo Fizz0x11/fizz-notes-studio --pattern NotesStudio.exe
+也可用已获授权的浏览器打开 https://github.com/Fizz0x11/fizz-notes-studio/releases/tag/v1.1.1 ，在 Assets 中下载 NotesStudio.exe。
+仓库是私有的。遇到 404、没有权限或缺少程序时，停在这里，让我向邀请人索取 EXE 或仓库读取权限。不使用其他下载站，不索取密码、验证码、令牌或 Cookie。用已有 EXE 安装无需 GitHub CLI。
+
+三、校验后再运行
+用 PowerShell 的 Get-FileHash -Algorithm SHA256 核对下载文件。此版本 NotesStudio.exe 的 SHA-256 应为
+27d49cd7ffd8c8b1cfb164ccc9a1c220cefa65f13513b7959a1ca01eb27422fe
+不一致就停止，不运行程序。若系统阻止运行，不要关闭安全防护。用普通用户权限把文件放入 %LOCALAPPDATA%\Programs\NotesStudio\v1.1.1\，给桌面创建「拾记」快捷方式。已有不同目标的快捷方式请保留。
+
+四、启动和验收
+在程序所在目录执行 .\NotesStudio.exe version 和 .\NotesStudio.exe self-test，等待进程结束并读取输出。预期分别为 NotesStudio 6 和 OK。无参数启动程序，等待本机工作台出现。运行 .\NotesStudio.exe status，确认返回 ok 为 true 且 build 为 6。ready 为 false 仅表示 Get 尚未连接。执行 .\NotesStudio.exe skill 读取使用说明。不要为验收提交链接、导入我的私人资料或登录账号。
+最后告诉我程序路径、快捷方式、校验结果、版本和工作台状态。若后续需要收录，请让我本人在专用 Edge 窗口完成 Get 登录。只有在我明确授权后才可提交真实任务。
