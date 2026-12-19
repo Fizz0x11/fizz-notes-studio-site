@@ -54,3 +54,17 @@ async function copyInstall(button,content){
 }
 for(const id of ['oneCopy','copyAI','copyAll'])$('#'+id).onclick=()=>copyInstall($('#'+id),id==='copyAll'?textForAI:shortPrompt);
 if(location.hash==='#use')location.replace('#install');
+
+const flowCopy={
+ submit:['先去重，再选择要抓取的链接','登录自己的 Get，粘贴分享链接并点「提取全部链接」。核对地址，勾选 1 至 5 条，点「提交选中项」。','任务中心已勾选一条待提交的视频链接'],
+ receipt:['已接收，等 Get 生成笔记','拿到编号后点「读取笔记」。如果还没有正文，稍后再读，或开启自动回读。遇到频率或额度限制时，先查看执行记录。','模拟回执与读取笔记按钮'],
+ analysis:[document.querySelector('#flowText h3').textContent,document.querySelector('#flowText p').textContent,'原文或转写与 AI 笔记对照']
+};
+const flowShot=document.querySelector('.flow-shot');
+document.querySelectorAll('[data-flow]').forEach(button=>button.onclick=()=>{
+ const key=button.dataset.flow,[heading,description,alt]=flowCopy[key];
+ document.querySelectorAll('[data-flow]').forEach(el=>el.setAttribute('aria-pressed',String(el===button)));
+ document.querySelector('#flowText h3').textContent=heading;
+ document.querySelector('#flowText p').textContent=description;
+ flowShot.dataset.img=key+'.png';flowShot.querySelector('img').src=flowShot.dataset.img;flowShot.querySelector('img').alt=alt;
+});

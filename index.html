@@ -1,62 +1,74 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>拾记 NotesStudio · 把收藏变成可检索的个人笔记</title>
-<meta name="description" content="Windows 个人笔记工作台。批量整理链接，导入本机知识包，离线检索并从摘录回到原文。打开即可试用页面上的示例。">
+<title>拾记 NotesStudio · Get 笔记助手 · 批量抓取与 AI 分析</title>
+<meta name="description" content="把小红书、哔哩哔哩、抖音和微信公众号的公开链接批量交给 Get，跟踪抓取进度，对照原文或转写查看 AI 笔记。">
 <meta name="theme-color" content="#101310"><meta name="referrer" content="no-referrer">
-<meta property="og:title" content="拾记 NotesStudio · 收藏过的内容，用时找得到。"><meta property="og:description" content="收录、检索、回看，让自己的笔记派上用场。Windows 个人版。"><meta property="og:image" content="https://fizz0x11.github.io/fizz-notes-studio-site/cover.jpg">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=build8"><script defer src="main.js?v=build8"></script></head>
+<meta property="og:title" content="拾记 NotesStudio · 批量抓取文章和视频，查看 Get 的 AI 分析"><meta property="og:description" content="把小红书、哔哩哔哩、抖音和微信公众号的公开链接批量交给 Get，跟踪抓取进度，对照原文或转写查看 AI 笔记。"><meta property="og:image" content="https://fizz0x11.github.io/fizz-notes-studio-site/collect.jpg">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=capture1"><script defer src="main.js?v=capture1"></script></head>
 <body>
 <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol><symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol><symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol></svg>
-<header><div class="wrap top"><a href="#home" class="brand"><img src="mark.svg" width="35" height="35" alt="">拾记 <span>NotesStudio</span></a><nav><a href="#demo">试一试</a><a href="#tour">界面实拍</a><a href="#install">AI 安装</a><a href="#faq">常见问题</a></nav><a class="outline btn" href="#get">获取拾记 <svg><use href="#out"/></svg></a></div></header>
+<header><div class="wrap top"><a href="#home" class="brand"><img src="mark.svg" width="35" height="35" alt="">拾记 <span>NotesStudio</span></a><nav><a href="#demo">抓取分析</a><a href="#tour">界面实拍</a><a href="#install">AI 安装</a><a href="#faq">常见问题</a></nav><a class="outline btn" href="#get">获取拾记 <svg><use href="#out"/></svg></a></div></header>
 <main id="home">
 <section class="hero"><div class="wrap split">
 <div class="intro"><div class="tag"><i></i> Windows 个人版 <span>/</span> v1.1.2</div>
-<h1>收藏过的内容，<br><em>用时找得到。</em></h1>
-<p>让自己的 AI 帮你安装拾记。工作台开着，就能让它找笔记、核对原文，或按你的要求导入和备份。</p>
+<h1>批量抓取链接，<br><em>看 AI 分析。</em></h1>
+<p>粘贴文章和视频的分享链接，拾记帮你去重、分批提交给 Get。生成笔记后，把 AI 提炼的要点和原文或视频转写放在一起核对。</p>
 <div class="handoff">
 <div id="oneLine">请按 https://fizz0x11.github.io/fizz-notes-studio-site/install.txt 装好拾记，读取内置 Skill，确认能连接工作台，再按我的需要教我用。</div>
 <div class="actions"><button id="oneCopy" class="btn primary">复制安装提示词</button><a id="how" href="#install">完整说明 →</a></div>
 <small id="handoffStatus" role="status">适用于能操作 Windows 的 AI。请准备好安装程序或下载权限。</small></div>
-<div class="micro"><a href="#demo">试试离线问答 ↗</a>　·　<a href="#tour">看看工作台 ↗</a></div>
+<div class="micro"><a href="#demo">看抓取分析流程 ↗</a>　·　<a href="#tour">看看工作台 ↗</a></div>
 </div>
 <div class="art"><div class="grid"></div>
-<button class="frame" data-img="overview.jpg" aria-label="放大工作台总览演示图"><img src="overview.jpg" alt="拾记个人版总览，含演示笔记统计、预算和收录趋势" width="1830" height="1206"></button>
-<a class="float" href="#demo"><span><svg><use href="#lens"/></svg> 会议结束，怎么跟进行动项？</span>
-<strong>谁负责、交付什么、何时完成。</strong><small><svg><use href="#book"/></svg> 摘录自《让会议纪要变成行动清单》<svg><use href="#out"/></svg></small></a>
-<div class="caption">工作台实拍 · 演示数据</div>
+<button class="frame" data-img="collect.jpg" aria-label="放大批量收录任务中心"><img src="collect.jpg" alt="拾记任务中心，展示链接去重和待提交队列" width="1440" height="960"></button>
+<a class="float" href="#demo"><span><svg><use href="#book"/></svg> 批量收录 · 实测</span>
+<strong>粘贴 3 条，去重后待提交 2 条</strong><small>接下来怎么看 AI 分析？<svg><use href="#arrow"/></svg></small></a>
+<div class="caption">工作台实拍 · 测试链接，未提交给 Get</div>
 </div></div></section>
 <section id="demo" class="light"><div class="wrap split lab">
-<div><div class="label">01 / 离线问答</div><h2>你问一句，<br>笔记给出原文。</h2><p>选择话题，查看桌面版对这条问题给出的首条摘录。展开出处，核对原文。</p><small>预设问题展示 v1.1.1 实测摘录。自由输入仅在网页样例中查找关键词，不会上传。</small></div>
-<div class="demoBox"><form id="form"><svg><use href="#lens"/></svg><input id="query" aria-label="检索示例笔记" maxlength="100" autocomplete="off" value="会议结束，怎么跟进行动项？"><button aria-label="搜索"><svg><use href="#arrow"/></svg></button></form>
-<div id="prompts"></div><div id="answer" aria-live="polite"></div></div>
-</div></section>
-<section id="tour" class="wrap block"><div class="label">02 / 工作台实览</div><h2>从收进来，到真正用起来。</h2><p class="note">Windows 上使用发行版 EXE 实拍，展示完整工作台视口。笔记与待提交链接均为测试样例，未登录 Get。</p>
+<div><div class="label">01 / 链接抓取与 AI 分析</div><h2>一条视频链接，<br>能得到什么？</h2>
+<p>以一条讲会议纪要的视频为例。先看 Get 提炼了哪些要点，再对照视频转写，核实讲者说了什么。</p>
+<small>支持小红书、哔哩哔哩、抖音和微信公众号的公开分享链接。需本人登录 Get，结果取决于原帖状态、账号权限和额度。</small></div>
+<div class="demoBox capture">
+<div class="flow-nav" role="group" aria-label="查看抓取分析各步骤">
+<button data-flow="submit" aria-pressed="false">1　批量提交</button>
+<button data-flow="receipt" aria-pressed="false">2　读取结果</button>
+<button data-flow="analysis" aria-pressed="true">3　查看分析</button></div>
+<div aria-live="polite" id="flowText"><h3>原文和 AI 笔记，分开看</h3><p>转写里提到负责人和截止日期，AI 笔记还列出了待确认的问题。需要引用原话时，点「查看来源」回到原帖。</p></div>
+<button class="flow-shot" data-img="analysis.png" aria-label="放大当前步骤截图"><img src="analysis.png" alt="原文或转写与 AI 笔记对照"></button>
+<small>桌面版界面截图 · 模拟回执与示例笔记，网页不发起抓取</small>
+</div></div></section>
+<section id="tour" class="wrap block"><div class="label">02 / 工作台实览</div><h2>一批链接，逐条看进度。</h2><p class="note">Windows 上使用发行版 EXE 实拍，展示完整工作台视口。笔记与待提交链接均为测试样例，未登录 Get。</p>
 <div class="tour"><div class="choices">
 <button data-screen="collect.jpg" aria-pressed="true"><strong>01　批量收录链接</strong><span>粘贴多条分享链接，查重后分批提交。图中 3 条测试链接去重后留下 2 条，未向 Get 发送。</span></button>
 <button data-screen="overview.jpg" aria-pressed="false"><strong>02　看清任务进度</strong><span>追踪每天的发送尝试、成功回执和异常记录。本机可自行设置日上限。</span></button>
 <button data-screen="search.jpg" aria-pressed="false"><strong>03　从摘录回查笔记</strong><span>按标题和正文找相关片段。区分原文、转写和 AI 笔记，点开引用核对。</span></button>
 <button data-screen="learn.jpg" aria-pressed="false"><strong>04　按需求学习</strong><span>从 AI 入门到办公提效，按主题挑选内容。收藏好笔记，安排下一次复习。</span></button>
 </div><button class="stage" data-img="collect.jpg" aria-label="放大当前工作台截图"><img src="collect.jpg" alt="任务中心示例" loading="lazy"><span>点击放大 · 完整视口 <svg><use href="#out"/></svg></span></button></div>
-<div class="proof"><div class="proof-head"><div><div class="label">小样本实测　/　Windows x64 · Build 6</div><h3>同样的问题，能找到哪篇笔记？</h3></div><a class="btn neutral" download href="examples.json">下载 6 篇样例 ↓</a></div>
-<div class="score"><div><b>2 → 6 <small>/ 6</small></b>原问题首条命中<br><small>v1.1.0 → v1.1.1</small></div><div><b>6 <small>/ 6</small></b>改写提问首条命中<br><small>v1.1.1</small></div><div><b>3 <small>/ 3</small></b>无关提问没有返回引用<br><small>v1.1.1</small></div></div>
-<p class="note">在空白空间里导入这 6 篇示例笔记，用离线问答逐个检索。首条命中指第一条引用指向预期笔记。样例参与了调优，这些数字不能推算成其他知识库的准确率，也不代表 Get 联网收录成功率。</p>
-<div class="links"><a href="checks.txt" target="_blank">核对全部 15 个问题 ↗</a><a href="full.jpg" target="_blank">查看整页长截图 ↗</a><a href="reader.jpg" target="_blank">查看原文弹窗 ↗</a></div></div></section>
-<section id="faq" class="wrap split block"><div><div class="label">03 / 使用须知</div><h2>开始之前</h2></div>
+<div class="links"><a href="full.jpg" target="_blank">查看整页长截图 ↗</a><a href="#search">收录后怎么检索？ ↓</a></div></section>
+<section id="search" class="light"><div class="wrap split lab">
+<div><div class="label">03 / 收录之后 · 离线检索</div><h2>从收过的笔记里，<br>找回那段原文。</h2><p>选择话题，查看桌面版对这条问题给出的首条摘录。展开出处，核对原文。</p><small>预设问题展示 v1.1.1 实测摘录。自由输入仅在网页样例中查找关键词，不会上传。</small></div>
+<div class="demoBox"><form id="form"><svg><use href="#lens"/></svg><input id="query" aria-label="检索示例笔记" maxlength="100" autocomplete="off" value="会议结束，怎么跟进行动项？"><button aria-label="搜索"><svg><use href="#arrow"/></svg></button></form>
+<div id="prompts"></div><div id="answer" aria-live="polite"></div></div>
+</div><div class="wrap testlinks"><a href="checks.txt">查看 15 个离线检索测试 ↗</a><a href="examples.json" download>下载 6 篇练习笔记 ↓</a></div></section>
+
+<section id="faq" class="wrap split block"><div><div class="label">04 / 使用须知</div><h2>开始之前</h2></div>
 <div class="qa">
-<details open><summary>打开程序就要登录 Get 吗？</summary><p>打开即可写笔记、导入知识包、搜索和复习。需要将链接交给 Get 或读取生成结果时，再在专用 Edge 窗口登录本人账号。可用功能及额度取决于账号权限。</p></details>
+<details open><summary>为什么收到编号，还没看到 AI 分析？</summary><p>编号表示 Get 已接收链接。等正文生成后再点「读取笔记」，不用重复提交。也可以勾选「自动回读已接收笔记」，保持页面在前台并连接 Get。每三分钟最多读取一条，每条最多自动尝试三次。</p></details>
+<details><summary>打开程序就要登录 Get 吗？</summary><p>打开即可写笔记、导入知识包、搜索和复习。需要将链接交给 Get 或读取生成结果时，再在专用 Edge 窗口登录本人账号。可用功能及额度取决于账号权限。</p></details>
 <details><summary>笔记存在哪里？换电脑怎么办？</summary><p>笔记保存在当前电脑的浏览器存储中。清理站点数据或更换电脑前，请先导出备份。任务回执和登录状态不会随备份迁移。提交链接会把该链接发送给 Get，离线检索无需发送正文。</p></details>
 <details><summary>离线问答需要配置大模型吗？</summary><p>不需要。拾记在本机匹配问题与已有笔记，提取相关段落并显示出处。没有合适的内容时，可以换关键词或补充材料。</p></details>
 <details><summary>下载后会附带整套知识库吗？</summary><p>个人版首次启动是空库。你可以导入自己的文档或备份，也可以让 AI 带你导入单独取得的知识包。<a href="validation.txt">查看知识库实测</a></p></details>
 <details><summary>能让我的 AI 助手操作吗？</summary><p>可以。工作台保持打开，每个空间保留一个页面。把需求告诉能操作本机的 AI，它能读取内置说明，直接统计、列出、检索、回查、导入或导出笔记。无需额外脚本。登录验证由你本人完成，提交前请核对账号和链接。</p></details>
 </div></section>
 <section id="install" class="wrap block">
-<div class="label">04 / 交给本机 AI 安装</div><h2>把这个链接发给你的 AI。</h2>
+<div class="label">05 / 交给本机 AI 安装</div><h2>把这个链接发给你的 AI。</h2>
 <div class="aiCard"><div><strong>装好拾记，检查工作台连接，再按我的需要教我用。</strong>
 <a id="installLink" href="install.txt" target="_blank" rel="noopener">https://fizz0x11.github.io/fizz-notes-studio-site/install.txt</a></div>
 <button id="copyAI" class="btn primary">复制给 AI <svg><use href="#arrow"/></svg></button></div>
 <p class="note" id="copyStatus" role="status">适用于能操作 Windows 电脑的 AI。私有测试期间，需要已获授权的 GitHub 账号，或邀请人提供的 EXE。链接本身不授予下载权限。</p>
 <details class="instructions"><summary>查看完整安装提示词</summary><pre id="promptText"></pre><button class="btn neutral" id="copyAll">复制完整提示词</button></details>
-</section><section id="get" class="wrap"><div class="download"><div><div class="label">WINDOWS x64　 /　 邀请体验</div><h2>把拾记带到自己的电脑。</h2><p>当前为私有测试版。已有仓库权限的用户可下载 NotesStudio.exe。未获授权时，请向邀请人索取程序。</p></div><div><a class="btn dark" href="https://github.com/Fizz0x11/fizz-notes-studio/releases/latest" target="_blank" rel="noreferrer">已获授权，前往下载 <svg><use href="#out"/></svg></a><button id="request" type="button">复制试用申请</button><span id="feedback" role="status"></span></div></div></section>
+</section><section id="get" class="wrap"><div class="download"><div><div class="label">WINDOWS x64　 /　 邀请体验</div><h2>从第一条分享链接开始。</h2><p>当前为私有测试版。已有仓库权限的用户可下载 NotesStudio.exe。未获授权时，请向邀请人索取程序。</p></div><div><a class="btn dark" href="https://github.com/Fizz0x11/fizz-notes-studio/releases/latest" target="_blank" rel="noreferrer">已获授权，前往下载 <svg><use href="#out"/></svg></a><button id="request" type="button">复制试用申请</button><span id="feedback" role="status"></span></div></div></section>
 </main><footer class="wrap"><a class="brand" href="#home"><img src="mark.svg" width="28" height="28" alt="">拾记 <span>NotesStudio</span></a><small>fizz猫 出品　 ·　 独立工具，与 Get 官方无隶属关系</small></footer>
 <dialog id="zoom" aria-label="界面大图"><button id="close" aria-label="关闭大图">×</button><img alt="工作台大图"></dialog></body></html>
