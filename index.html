@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾记 NotesStudio · 把收藏变成可检索的个人笔记</title>
+<meta name="description" content="Windows 个人笔记工作台。批量整理链接，导入本机知识包，离线检索并从摘录回到原文。打开即可试用页面上的示例。">
+<meta name="theme-color" content="#101310"><meta name="referrer" content="no-referrer">
+<meta property="og:title" content="拾记 NotesStudio · 收藏过的内容，用时找得到。"><meta property="og:description" content="收录、检索、回看，让自己的笔记派上用场。Windows 个人版。"><meta property="og:image" content="https://fizz0x11.github.io/fizz-notes-studio-site/cover.jpg">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="main.js"></script></head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol><symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol><symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol></svg>
+<header><div class="wrap top"><a href="#home" class="brand"><img src="mark.svg" width="35" height="35" alt="">拾记 <span>NotesStudio</span></a><nav><a href="#demo">试一试</a><a href="#tour">功能一览</a><a href="#faq">常见问题</a></nav><a class="outline btn" href="#get">获取拾记 <svg><use href="#out"/></svg></a></div></header>
+<main id="home">
+<section class="hero"><div class="wrap split">
+<div class="intro"><div class="tag"><i></i> Windows 个人版 <span>/</span> v1.1.0</div>
+<h1>收藏过的内容，<br><em>用时找得到。</em></h1>
+<p>把散落的文章、视频链接和读书笔记整理到一起。想用时，直接提问，从答案点回当时读过的那一段。</p>
+<div class="actions"><a class="btn primary" href="#demo">试试离线问答 <svg><use href="#arrow"/></svg></a><a class="btn neutral" href="#tour">看看工作台</a></div>
+<div class="micro">单文件启动 <b>·</b> 无需登录即可阅读 <b>·</b> 支持导入知识包</div>
+</div>
+<div class="art"><div class="grid"></div>
+<button class="frame" data-img="overview.jpg" aria-label="放大工作台总览演示图"><img src="overview.jpg" alt="拾记个人版总览，含演示笔记统计、预算和收录趋势" width="1830" height="1206"></button>
+<a class="float" href="#demo"><span><svg><use href="#lens"/></svg> 会议结束，怎么跟进行动项？</span>
+<strong>记录负责人、交付物和截止时间。</strong><small><svg><use href="#book"/></svg> 摘录自《让会议纪要变成行动清单》<svg><use href="#out"/></svg></small></a>
+<div class="caption">工作台实拍 · 演示数据</div>
+</div></div></section>
+<section id="demo" class="light"><div class="wrap split lab">
+<div><div class="label">01 / 离线问答</div><h2>你问一句，<br>笔记给出原文。</h2><p>选一个问题，或者输入你想找的关键词。点开出处，核对摘录前后的内容。</p><small>网页仅用 6 篇示例笔记演示检索，不上传输入内容。</small></div>
+<div class="demoBox"><form id="form"><svg><use href="#lens"/></svg><input id="query" aria-label="检索示例笔记" maxlength="100" autocomplete="off" value="会议结束，怎么跟进行动项？"><button aria-label="搜索"><svg><use href="#arrow"/></svg></button></form>
+<div id="prompts"></div><div id="answer" aria-live="polite"></div></div>
+</div></section>
+<section id="tour" class="wrap block"><div class="label">02 / 工作台实览</div><h2>从收进来，到真正用起来。</h2>
+<div class="tour"><div class="choices">
+<button data-screen="collect.jpg" aria-pressed="true"><strong>01　批量收录链接</strong><span>粘贴多条分享链接，查重后分批提交。遇到限制就暂停，保留待处理任务。</span></button>
+<button data-screen="overview.jpg" aria-pressed="false"><strong>02　看清任务进度</strong><span>追踪每天的发送尝试、成功回执和异常记录。本机可自行设置日上限。</span></button>
+<button data-screen="search.jpg" aria-pressed="false"><strong>03　从摘录回查笔记</strong><span>按标题和正文找相关片段。区分原文、转写和 AI 笔记，点开引用核对。</span></button>
+<button data-screen="learn.jpg" aria-pressed="false"><strong>04　按需求学习</strong><span>从 AI 入门到办公提效，按主题挑选内容。收藏好笔记，安排下一次复习。</span></button>
+</div><button class="stage" data-img="collect.jpg" aria-label="放大当前工作台截图"><img src="collect.jpg" alt="任务中心示例" loading="lazy"><span>点击放大 · 演示数据 <svg><use href="#out"/></svg></span></button></div>
+</section>
+<section id="faq" class="wrap split block"><div><div class="label">03 / 使用须知</div><h2>开始之前</h2></div>
+<div class="qa">
+<details open><summary>打开程序就要登录 Get 吗？</summary><p>打开即可写笔记、导入知识包、搜索和复习。需要将链接交给 Get 或读取生成结果时，再在专用 Edge 窗口登录本人账号。可用功能及额度取决于账号权限。</p></details>
+<details><summary>笔记存在哪里？换电脑怎么办？</summary><p>笔记保存在当前电脑的浏览器存储中。清理站点数据或更换电脑前，请先导出备份。任务回执和登录状态不会随备份迁移。提交链接会把该链接发送给 Get，离线检索无需发送正文。</p></details>
+<details><summary>离线问答需要配置大模型吗？</summary><p>不需要。拾记在本机匹配问题与已有笔记，提取相关段落并显示出处。没有合适的内容时，可以换关键词或补充材料。</p></details>
+<details><summary>下载后会附带整套知识库吗？</summary><p>个人版首次启动是空库。你可以导入自己的文档或备份，也可以直接选择单独取得的拾记 ZIP 或 .nskb 知识包。</p></details>
+<details><summary>能让我的 AI 助手操作吗？</summary><p>可以。让能操作本机的 AI 执行 <code>NotesStudio.exe skill</code> 获取内置使用说明。登录验证由你本人完成，提交前请核对账号和链接。</p></details>
+</div></section>
+<section id="get" class="wrap"><div class="download"><div><div class="label">WINDOWS x64　 /　 邀请体验</div><h2>把拾记带到自己的电脑。</h2><p>当前为私有测试版。已有仓库权限的用户可下载 NotesStudio.exe。未获授权时，请向邀请人索取程序。</p></div><div><a class="btn dark" href="https://github.com/Fizz0x11/fizz-notes-studio/releases/latest" target="_blank" rel="noreferrer">已获授权，前往下载 <svg><use href="#out"/></svg></a><button id="request" type="button">复制试用申请</button><span id="feedback" role="status"></span></div></div></section>
+</main><footer class="wrap"><a class="brand" href="#home"><img src="mark.svg" width="28" height="28" alt="">拾记 <span>NotesStudio</span></a><small>fizz猫 出品　 ·　 独立工具，与 Get 官方无隶属关系</small></footer>
+<dialog id="zoom" aria-label="界面大图"><button id="close" aria-label="关闭大图">×</button><img alt="工作台大图"></dialog></body></html>
